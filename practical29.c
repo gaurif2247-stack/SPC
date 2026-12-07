@@ -1,4 +1,4 @@
- Program:  #include <stdio.h>
+#include <stdio.h>
 struct Employee {
     int id;
     char name[50];          // Array within structure (string)
