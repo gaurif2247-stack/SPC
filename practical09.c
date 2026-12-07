@@ -22,5 +22,6 @@ int main() {
     printf("(ii)  S = ut + 1/2*at^2    -> Result: %.2f\n", S);
     printf("(iii) T = 2a + sqrt(b) + 9c  -> Result: %.2f\n", T);
     printf("(iv)  H = sqrt(b^2 + p^2)  -> Result: %.2f\n", H);
+    
     return 0;
 }
