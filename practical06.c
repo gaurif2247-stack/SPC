@@ -4,6 +4,7 @@ int main() {
     unsigned int positive_only = 10;
     float price = 5.5f;
     char letter = 'A';
+    
     printf("--- Sizes ---\n");
     printf("Size of int   : %d byte(s)\n", sizeof(score));
     printf("Size of float : %d byte(s)\n", sizeof(price));
